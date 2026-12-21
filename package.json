@@ -35,7 +35,7 @@
     "cspell": "^10.7.0",
     "esbuild": "^0.28.2",
     "lefthook": "^2.3.2",
-    "oxfmt": "0.82.0",
+    "oxfmt": "0.83.0",
     "oxlint": "1.97.0",
     "semver": "^7.8.6",
     "typescript": "^7.0.2"
