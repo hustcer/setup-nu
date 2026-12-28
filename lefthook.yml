@@ -37,7 +37,7 @@ pre-commit:
         - rebase
       stage_fixed: true
       glob: '*.{ts,tsx,js,jsx,es,cjs,mjs}'
-      run: pnpm oxlint --fix {staged_files}
+      run: pnpm oxlint --fix --no-error-on-unmatched-pattern {staged_files}
     fmt:
       skip:
         - merge
